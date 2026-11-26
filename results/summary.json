@@ -1,0 +1,125 @@
+{
+  "aggregate": {
+    "accuracy": 0.935064935064935,
+    "balanced_accuracy": 0.9273570747166837,
+    "macro_f1": 0.9315311497111279,
+    "weighted_f1": 0.9347297891731976,
+    "macro_auc_ovr": 0.9715485416927137,
+    "log_loss": 0.2790124377075419,
+    "brier_multiclass": 0.11368129617123907
+  },
+  "folds": [
+    {
+      "accuracy": 0.9450261780104712,
+      "balanced_accuracy": 0.9381461675579322,
+      "macro_f1": 0.9417014709129736,
+      "weighted_f1": 0.9442381173091874,
+      "macro_auc_ovr": 0.9900391960672205,
+      "log_loss": 0.1977563580699851,
+      "brier_multiclass": 0.08574627707470736,
+      "best_val_macro_f1": 0.9606803145574836,
+      "best_val_swap_macro_f1": null,
+      "selection": "val",
+      "best_selection_score": 0.9606803145574836,
+      "best_epoch": 94,
+      "epochs_run": 119,
+      "teacher_test_accuracy": 0.9738219895287958
+    },
+    {
+      "accuracy": 0.9407216494845361,
+      "balanced_accuracy": 0.9387671667857426,
+      "macro_f1": 0.9384926832089769,
+      "weighted_f1": 0.940711005686829,
+      "macro_auc_ovr": 0.9860762304343248,
+      "log_loss": 0.2038472269943348,
+      "brier_multiclass": 0.09745086822131381,
+      "best_val_macro_f1": 0.9453073353336743,
+      "best_val_swap_macro_f1": null,
+      "selection": "val",
+      "best_selection_score": 0.9453073353336743,
+      "best_epoch": 89,
+      "epochs_run": 114,
+      "teacher_test_accuracy": 0.9587628865979382
+    },
+    {
+      "accuracy": 0.9248704663212435,
+      "balanced_accuracy": 0.9108329075114971,
+      "macro_f1": 0.9222749207075727,
+      "weighted_f1": 0.9242714767801266,
+      "macro_auc_ovr": 0.9617947605807564,
+      "log_loss": 0.4426444834656558,
+      "brier_multiclass": 0.14322654952054198,
+      "best_val_macro_f1": 0.9562628625896319,
+      "best_val_swap_macro_f1": null,
+      "selection": "val",
+      "best_selection_score": 0.9562628625896319,
+      "best_epoch": 123,
+      "epochs_run": 148,
+      "teacher_test_accuracy": 0.9481865284974094
+    },
+    {
+      "accuracy": 0.9192708333333334,
+      "balanced_accuracy": 0.9139481379959348,
+      "macro_f1": 0.9133573416236093,
+      "weighted_f1": 0.9191533681009023,
+      "macro_auc_ovr": 0.9707225704777066,
+      "log_loss": 0.29636207004086557,
+      "brier_multiclass": 0.13762631409238,
+      "best_val_macro_f1": 0.9417710180266009,
+      "best_val_swap_macro_f1": null,
+      "selection": "val",
+      "best_selection_score": 0.9417710180266009,
+      "best_epoch": 39,
+      "epochs_run": 64,
+      "teacher_test_accuracy": 0.9635416666666666
+    },
+    {
+      "accuracy": 0.9454545454545454,
+      "balanced_accuracy": 0.9354257340272527,
+      "macro_f1": 0.9410486105737955,
+      "weighted_f1": 0.9445523578631669,
+      "macro_auc_ovr": 0.9812576131474745,
+      "log_loss": 0.25402463432999073,
+      "brier_multiclass": 0.10425072127486784,
+      "best_val_macro_f1": 0.9678797048362267,
+      "best_val_swap_macro_f1": null,
+      "selection": "val",
+      "best_selection_score": 0.9678797048362267,
+      "best_epoch": 82,
+      "epochs_run": 107,
+      "teacher_test_accuracy": 0.9636363636363636
+    }
+  ],
+  "mean_std": {
+    "accuracy": {
+      "mean": 0.935068734520826,
+      "std": 0.012171170377040344
+    },
+    "balanced_accuracy": {
+      "mean": 0.9274240227756717,
+      "std": 0.013825006907995676
+    },
+    "macro_f1": {
+      "mean": 0.9313750054053858,
+      "std": 0.012828908895634237
+    },
+    "macro_auc_ovr": {
+      "mean": 0.9779780741414965,
+      "std": 0.011579595683382985
+    }
+  },
+  "model_stats": {
+    "parameters": 928739,
+    "checkpoint_size_mb_fp32": 3.850135,
+    "image_size": 320,
+    "gflops_fvcore": 0.11796448,
+    "gflops_note": "fvcore counts one multiply-add as one FLOP (i.e. GMACs)",
+    "gpu_latency_ms_fp32_bs1": 6.149899971205741,
+    "gpu_inference_activation_mb": 5.9392,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cpu_latency_ms_fp32_bs1": 12.036200001602992,
+    "cpu_threads": 10,
+    "cpu_name": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "latency_note": "median of repeated batch-1 forward passes after warm-up"
+  }
+}

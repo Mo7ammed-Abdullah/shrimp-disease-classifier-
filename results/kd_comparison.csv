@@ -1,0 +1,6 @@
+run,folder,params_M,val_f1,test_acc,test_acc_sd,test_f1,test_f1_sd,acc_change_pts,folds_better,per_fold_change
+convnext_tiny__strong__320px,20261115_133820,27.822,0.9796,0.9616,0.0093,0.9609,0.0093,,,
+feathernetx,20261111_093040,0.739,0.8782,0.864,0.0194,0.8544,0.0207,,,
+mobilenet_v3_small_slim__kd-convnext_tiny_T4_a0.3__strong__320px,20261115_153631,0.929,0.9544,0.9351,0.0122,0.9314,0.0128,0.5211,4,+1.31 +0.77 -1.30 +0.26 +1.56
+mobilenet_v3_small_slim__kd-convnext_tiny_T4_a0.5__strong__320px,20261115_184447,0.929,0.9494,0.9346,0.0227,0.9325,0.0232,0.4705,3,+2.36 +1.55 -3.37 +0.00 +1.82
+mobilenet_v3_small_slim__strong__320px,20261110_211040,0.929,0.9497,0.9299,0.0079,0.9265,0.0092,,,

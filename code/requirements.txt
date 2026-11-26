@@ -1,0 +1,19 @@
+# Python 3.10 - 3.13. Install INSIDE the venv, always via `python -m pip`.
+#
+# STEP 1 - CUDA build of PyTorch first (plain `pip install torch` on Windows is CPU-only):
+#   python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# STEP 2:
+#   python -m pip install -r requirements.txt
+
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+pillow>=9.1
+scikit-learn>=1.3
+matplotlib>=3.7
+fvcore>=0.1.5          # GFLOPs
+transformers>=4.40     # only needed for --model mobilevit_xxs
+onnx>=1.16             # benchmark.py: ONNX export
+onnxscript>=0.1        # benchmark.py: ONNX export on newer PyTorch
+onnxruntime>=1.18      # benchmark.py: ONNX Runtime latency and INT8
+timm>=0.9             # only needed for the reduced-width models (mobilenet_v3_small_075_slim / _050_slim)

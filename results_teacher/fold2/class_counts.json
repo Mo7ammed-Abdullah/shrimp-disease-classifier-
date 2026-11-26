@@ -1,0 +1,17 @@
+{
+  "train": {
+    "BG": 308,
+    "Healthy": 335,
+    "WSSV": 508
+  },
+  "val": {
+    "BG": 103,
+    "Healthy": 114,
+    "WSSV": 169
+  },
+  "test": {
+    "BG": 104,
+    "Healthy": 114,
+    "WSSV": 170
+  }
+}

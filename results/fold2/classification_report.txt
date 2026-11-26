@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+          BG     0.9245    0.9423    0.9333       104
+     Healthy     0.9375    0.9211    0.9292       114
+        WSSV     0.9529    0.9529    0.9529       170
+
+    accuracy                         0.9407       388
+   macro avg     0.9383    0.9388    0.9385       388
+weighted avg     0.9408    0.9407    0.9407       388

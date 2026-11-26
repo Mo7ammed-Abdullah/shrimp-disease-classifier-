@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.9587628865979382,
+  "balanced_accuracy": 0.9587143764388347,
+  "macro_f1": 0.956233836041379,
+  "weighted_f1": 0.9587613039373459,
+  "macro_auc_ovr": 0.9925218717491466,
+  "log_loss": 0.15105668133358824,
+  "brier_multiclass": 0.0623497273101768,
+  "best_val_macro_f1": 0.9703670464743772,
+  "best_val_swap_macro_f1": null,
+  "selection": "val",
+  "best_selection_score": 0.9703670464743772,
+  "best_epoch": 14,
+  "epochs_run": 40
+}

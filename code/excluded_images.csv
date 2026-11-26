@@ -1,0 +1,20 @@
+id,class,original_path,segmented_path,animal,reason
+cef1511106fe2cf11411,BG,BG/BG-26-img-1.jpg,BG/cef1511106fe2cf11411.png,A1 (BG-26),labelled BG in one source and Healthy in another; same photo: Healthy-70 is a 640 px re-export of BG-26-img-1
+85b3f69dfdf230c6f133,Healthy,Healthy/Healthy-70-_jpg.rf.1aad937a6752c72a2198bde313fde4f3.jpg,Healthy/85b3f69dfdf230c6f133.png,A1 (BG-26),labelled BG in one source and Healthy in another; same photo: Healthy-70 is a 640 px re-export of BG-26-img-1
+e76cc6d08890039ad1a3,BG,BG/BG-40-img-1.jpg,BG/e76cc6d08890039ad1a3.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+f5fe2f2d0ffac8e66a61,BG,BG/BG-40-img-3.jpg,BG/f5fe2f2d0ffac8e66a61.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+b5e655d0e6be73282d8a,Healthy,Healthy/Healthy-163-_jpg.rf.4e54965ae3430c30e6a9cfc99266c4c9.jpg,Healthy/b5e655d0e6be73282d8a.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+f8c85b88ec53428936a4,Healthy,Healthy/Healthy-164-_jpg.rf.a9ee3f45cb3af4bd0589da75a5735a76.jpg,Healthy/f8c85b88ec53428936a4.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+5e274a69cac654cb1ea4,Healthy,Healthy/Healthy-166-_jpg.rf.7e95ef681bfad28a66794a9550d72c94.jpg,Healthy/5e274a69cac654cb1ea4.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+ac6970e49fb67d39da73,Healthy,Healthy/Healthy-169-_jpg.rf.48d98bd2db14a6c0f9a13fde3a2ee0db.jpg,Healthy/ac6970e49fb67d39da73.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+35b2224bdea5a4c8daea,Healthy,Healthy/Healthy-170-_jpg.rf.dfef9de17ac0cca4949a9d58f4909630.jpg,Healthy/35b2224bdea5a4c8daea.png,A2 (BG-40),labelled BG in one source and Healthy in another; same animal photographed 7 times
+9db7258fe7ee9732d7b6,BG,BG/BG-56-img-1.jpg,BG/9db7258fe7ee9732d7b6.png,A3 (BG-56),labelled BG in one source and Healthy in another; same photo: Healthy-248 is a colour-shifted re-export
+beef49834b904626876d,Healthy,Healthy/Healthy-248-_jpg.rf.015dda6f460bafdc31fc42d5d4ee8c83.jpg,Healthy/beef49834b904626876d.png,A3 (BG-56),labelled BG in one source and Healthy in another; same photo: Healthy-248 is a colour-shifted re-export
+e7a0a40e06a0d5f18ab4,BG,BG/BG-60-img-2.jpg,BG/e7a0a40e06a0d5f18ab4.png,A4 (BG-60),"labelled BG in one source and Healthy in another; same animal, near-identical shots"
+b82d80781e78cd059672,Healthy,Healthy/Healthy-264-_jpg.rf.d57721206b64759fbf3a2697d75f26dd.jpg,Healthy/b82d80781e78cd059672.png,A4 (BG-60),"labelled BG in one source and Healthy in another; same animal, near-identical shots"
+eb6d4781acad1b862560,Healthy,Healthy/Healthy-265-_jpg.rf.2cee23f85ded6116976b9142c50745ca.jpg,Healthy/eb6d4781acad1b862560.png,A4 (BG-60),"labelled BG in one source and Healthy in another; same animal, near-identical shots"
+f86fbc4eecfcc58d2742,Healthy,Healthy/Healthy-266-_jpg.rf.3c6a87ddbe905c2c942b869b58272776.jpg,Healthy/f86fbc4eecfcc58d2742.png,A4 (BG-60),"labelled BG in one source and Healthy in another; same animal, near-identical shots"
+468930c551556ad29dd5,BG,BG/BG-64-img-1.jpg,BG/468930c551556ad29dd5.png,A5 (BG-64),labelled BG in one source and Healthy in another; same animal; Healthy-302 is a near-copy of 301
+b515b2ccf440bdf336e7,Healthy,Healthy/Healthy-269-_jpg.rf.95a5d338f6b5573bb9588bc2a2c5eae5.jpg,Healthy/b515b2ccf440bdf336e7.png,A5 (BG-64),labelled BG in one source and Healthy in another; same animal; Healthy-302 is a near-copy of 301
+a2ab5804dd570ca5ba33,Healthy,Healthy/Healthy-301-_jpg.rf.c528813b6b38095e51f2f633ee4f4afa.jpg,Healthy/a2ab5804dd570ca5ba33.png,A5 (BG-64),labelled BG in one source and Healthy in another; same animal; Healthy-302 is a near-copy of 301
+8edc344035352f3d7790,Healthy,Healthy/Healthy-302-_jpg.rf.53ccf2e4f6676a534aef4e8bcf72885c.jpg,Healthy/8edc344035352f3d7790.png,A5 (BG-64),labelled BG in one source and Healthy in another; same animal; Healthy-302 is a near-copy of 301

@@ -1,0 +1,5 @@
+run,label,images,with_mask,accuracy,gradcam_energy_on_shrimp_%,gradcampp_energy_on_shrimp_%,shrimp_share_of_image_%,pointing_game_hit_%,acc_original_masked_subset_%,acc_shrimp_only_%,acc_background_only_%,energy_on_shrimp_correct_%,energy_on_shrimp_wrong_%
+mobilenet_v3_small_slim__kd-convnext_tiny_T4_a0.3__strong__320px,MNV3 slim + KD (final),1925,1924,93.51,34.46,52.57,15.0,90.02,93.5,36.69,49.22,34.55,33.24
+mobilenet_v3_small_slim__strong__320px,MNV3 slim (no KD),1925,1924,93.04,31.35,41.91,15.0,78.38,93.04,35.97,47.09,31.17,33.69
+feathernetx,FeatherNetX (base paper),1925,1924,86.39,16.77,16.67,15.07,21.26,86.38,29.68,42.67,17.07,14.87
+convnext_tiny__strong__320px,ConvNeXt-Tiny (teacher),1925,1924,96.16,42.36,41.16,15.0,83.42,96.15,87.06,77.6,42.61,36.19
